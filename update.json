@@ -1,8 +1,8 @@
 {
-  "version": "10.2.0",
-  "build": 10002000,
-  "file": "GASLIGHT_CITY_v10.2.0.html",
-  "sha256": "dc08a476da53e2b6b020f6b70364de1b536b10ab2fdaeb48aa3a7516d91695b6",
-  "notes": "3D 시점(망원·높은 각도)과 그림자 얼룩·가장자리 손질, 먼 선 옅게",
+  "version": "10.3.0",
+  "build": 10003000,
+  "file": "GASLIGHT_CITY_v10.3.0.html",
+  "sha256": "314e857ea79e7ed904ac4e78e9dafec5c5814bd34f95982271e47f08c9828422",
+  "notes": "3D 건물 뒷벽 다시 만듦: 지붕 뒤·굴뚝 옆으로 삐져나오던 어두운 판 고침",
   "mandatory": false
 }
