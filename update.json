@@ -1,8 +1,8 @@
 {
-  "version": "10.5.0",
-  "build": 10005000,
-  "file": "GASLIGHT_CITY_v10.5.0.html",
-  "sha256": "77682ce41a9423877cdc7ce3c33fea8b5157d228106b273ddd6044abc09f2291",
-  "notes": "토지이용계획: 계획관이 바람·물길을 보고 공업·주거·도심·공원·농업 구역을 정함",
+  "version": "10.6.0",
+  "build": 10006000,
+  "file": "GASLIGHT_CITY_v10.6.0.html",
+  "sha256": "b59b19b9a2b20a4558cfa7e6ba5ebeb442fb459b73561bb990cdb405e2c9cac3",
+  "notes": "토지이용계획을 땅 매입·진입로·공장 이전까지: 공장은 바람 아래쪽으로 모임",
   "mandatory": false
 }
