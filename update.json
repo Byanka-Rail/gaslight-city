@@ -1,8 +1,8 @@
 {
-  "version": "10.4.0",
-  "build": 10004000,
-  "file": "GASLIGHT_CITY_v10.4.0.html",
-  "sha256": "7a18275b1d19c00f2d9b626a4def52618d62488e333e46da15b79eb1e3c514b7",
-  "notes": "3D 건물을 사방에서: 앞면(창·문·지붕)을 뒤쪽에도 붙임, 빈 뒷면 막음, 탈것 옆면",
+  "version": "10.5.0",
+  "build": 10005000,
+  "file": "GASLIGHT_CITY_v10.5.0.html",
+  "sha256": "77682ce41a9423877cdc7ce3c33fea8b5157d228106b273ddd6044abc09f2291",
+  "notes": "토지이용계획: 계획관이 바람·물길을 보고 공업·주거·도심·공원·농업 구역을 정함",
   "mandatory": false
 }
