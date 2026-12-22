@@ -1,8 +1,8 @@
 {
-  "version": "10.3.0",
-  "build": 10003000,
-  "file": "GASLIGHT_CITY_v10.3.0.html",
-  "sha256": "314e857ea79e7ed904ac4e78e9dafec5c5814bd34f95982271e47f08c9828422",
-  "notes": "3D 건물 뒷벽 다시 만듦: 지붕 뒤·굴뚝 옆으로 삐져나오던 어두운 판 고침",
+  "version": "10.4.0",
+  "build": 10004000,
+  "file": "GASLIGHT_CITY_v10.4.0.html",
+  "sha256": "7a18275b1d19c00f2d9b626a4def52618d62488e333e46da15b79eb1e3c514b7",
+  "notes": "3D 건물을 사방에서: 앞면(창·문·지붕)을 뒤쪽에도 붙임, 빈 뒷면 막음, 탈것 옆면",
   "mandatory": false
 }
