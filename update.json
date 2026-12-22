@@ -1,8 +1,8 @@
 {
-  "version": "9.67.0",
-  "build": 9067000,
-  "file": "GASLIGHT_CITY_v9.67.0.html",
-  "sha256": "7ce4eb4096e0a97b679fb82489d8fd20e636c656cea963cbe1c37c0b9700c168",
-  "notes": "그림 LOD: 멀리 볼 때 세부 줄임",
+  "version": "10.0.0",
+  "build": 10000000,
+  "file": "GASLIGHT_CITY_v10.0.0.html",
+  "sha256": "22e197ba39314bd204350e6ca71290822e3b47ad14cb81655176161d540e3ede",
+  "notes": "3D 도시: 평소 화면을 3D로(시점 회전·기울기, 해 그림자). 오른쪽 위 3D/2D 단추",
   "mandatory": false
 }
