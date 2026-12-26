@@ -1,8 +1,8 @@
 {
-  "version": "10.9.0",
-  "build": 10009000,
-  "file": "GASLIGHT_CITY_v10.9.0.html",
-  "sha256": "99c985c11b4f33f68ee39c50b44abe5a79020bf867bb4e67076360129ceaadb6",
-  "notes": "화면 정리·아르누보 장식, 3D 겹친 면 깜빡임 수정, 마차 새 모형과 긴 운행, 빛과 그림자 보강",
+  "version": "10.10.0",
+  "build": 10010000,
+  "file": "GASLIGHT_CITY_v10.10.0.html",
+  "sha256": "2fb8629313d3b0c16a347dabd29722fd8fe57ef037521834da631bf2c043ee29",
+  "notes": "3D: 벽·지붕 가장자리에 떠 있던 어두운 판 제거, 전화선은 가까이서만 옅게, 멈춤 방지 안전장치",
   "mandatory": false
 }
